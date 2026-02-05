@@ -1,0 +1,11 @@
+python-dotenv
+pyyaml
+oracledb
+oci
+pillow
+pdf2image
+gradio==5.32.1
+langchain
+langchain-core
+langchain-oci
+requests

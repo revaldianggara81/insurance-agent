@@ -1,0 +1,6 @@
+.env
+*.pem
+*.key
+gpua10
+.env
+EOF

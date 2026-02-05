@@ -1,0 +1,19 @@
+# bucket: rhb-insurance
+# namespace: oscjapac002
+# region: ap-singapore-1
+    # compartment-id: ocid1.compartment.oc1..aaaaaaaa5oskpq5a23s2jug43sm3n2ufikvuyuuidbjdsausvarkinzlqzta
+    # cred-name: RHB_CRED
+    # vector-index-name: RHB_INDEX
+    # chatdb-ai-profile-name: RHB_SQL
+    # docurag-ai-profile-name: RHB_RAG
+    # ai-agent-team: RHB_TEAM
+
+# db-user: RHB
+# db-cs: telkomsel_high
+# db-pass: Osc-indonesia123!
+# db-wallet-loc: ./raid/wallet_oscjapac/
+# db-wallet-zip: ./raid/wallet_oscjapac.zip
+
+# embedding_model: cohere.embed-multilingual-v3.0
+# chat_model: cohere.command-a-03-2025
+# vlm-model-ie: xai.grok-4
